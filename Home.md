@@ -67,4 +67,6 @@
 
 # 錯誤回報
 請使用 github 的 Issues 功能。  
-bug #1 ：父母免稅額：父母於暫繳稅課稅年度年滿55歲或60歲
+
+已知錯誤：
+   * [#1 父母免稅額：父母於暫繳稅課稅年度年滿55歲或60歲](https://github.com/leeyc0/hksalariestax/issues/1)
