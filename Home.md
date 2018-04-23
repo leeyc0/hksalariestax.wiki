@@ -7,6 +7,8 @@
 
 薪俸稅計算機計算所得的應繳稅款只作參考之用。小弟恕不負責因薪俸稅計算機計算錯誤造成的任何損失。
 
+另請參閱[已知錯誤清單](https://github.com/leeyc0/hksalariestax/issues?q=is%3Aopen+is%3Aissue+label%3Abug)。
+
 # 使用說明
 ## 支援瀏覽器
 近期版本的Edge/Firefox/Chrome/Opera/Safari應沒有問題，IE則為9或以上。
@@ -72,5 +74,3 @@
 
 # 錯誤回報
 請使用 github 的 Issues 功能。  
-
-[[已知錯誤清單|Bugs]]
